@@ -1,0 +1,355 @@
+{
+  "hotelName": "The Clouds Ahangama",
+  "slug": "the-clouds-ahangama",
+  "template": "tropical",
+  "data": {
+    "name": "The Clouds Ahangama",
+    "zone": "Ahangama",
+    "phone": "077 800 4358",
+    "booking_url": "https://www.booking.com/searchresults.html?ss=The+Clouds+Ahangama+Sri+Lanka",
+    "booking_search": "https://www.booking.com/searchresults.html?ss=The+Clouds+Ahangama+Sri+Lanka",
+    "instagram": "",
+    "google_maps_url": "https://maps.google.com/?cid=7155376160072875903&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "rating": 5,
+    "reviews_count": 1,
+    "address": "64/3 Munidasa Mawatha, Ahangama 80650, Sri Lanka"
+  },
+  "options": {
+    "static": true,
+    "skipPhotos": false,
+    "deploy": false
+  },
+  "content": {
+    "siteSettings": {
+      "name": "The Clouds Ahangama",
+      "tagline": "Your escape in Ahangama, Sri Lanka",
+      "contact": {
+        "phone": "077 800 4358",
+        "whatsapp": "0778004358",
+        "email": "info@the-clouds-ahangama.com",
+        "address": "64/3 Munidasa Mawatha, Ahangama 80650, Sri Lanka"
+      },
+      "booking": {
+        "url": "https://www.booking.com/hotel/lk/the-clouds-ahangama.html",
+        "buttonText": "Book Now"
+      },
+      "social": {
+        "instagram": "",
+        "googleMaps": "https://maps.google.com/?cid=7155376160072875903&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      },
+      "seo": {
+        "title": "The Clouds Ahangama | Beachfront Hotel in Ahangama, Sri Lanka",
+        "description": "Experience paradise at The Clouds Ahangama. Steps from the beach Ahangama, Sri Lanka. Perfect for surfers and beach lovers."
+      },
+      "mainImage": "/images/hotel/photo-01.jpg"
+    },
+    "homepage": {
+      "hero": {
+        "title": "Welcome to The Clouds Ahangama",
+        "subtitle": "Your beachfront escape in Ahangama",
+        "ctaText": "Book Your Stay",
+        "ctaUrl": "https://www.booking.com/hotel/lk/the-clouds-ahangama.html",
+        "backgroundImage": "/images/hotel/photo-01.jpg"
+      },
+      "about": {
+        "title": "About Us",
+        "description": "Nestled along the beautiful coast of Ahangama, The Clouds Ahangama offers an unforgettable experience in Sri Lanka's southern coast. Whether you're here for world-class surf breaks or simply to unwind by the ocean, we provide the perfect blend of comfort and authentic Sri Lankan hospitality.",
+        "image": "/images/hotel/photo-02.jpg"
+      },
+      "features": [
+        {
+          "title": "Beachfront Location",
+          "description": "Steps away from pristine sandy beaches",
+          "icon": "location"
+        },
+        {
+          "title": "Local Experience",
+          "description": "Immerse yourself in authentic Sri Lankan culture and cuisine",
+          "icon": "culture"
+        },
+        {
+          "title": "Surf Paradise",
+          "description": "Access to world-renowned surf breaks",
+          "icon": "surf"
+        }
+      ],
+      "gallery": {
+        "title": "Gallery",
+        "subtitle": "Discover our paradise",
+        "images": [
+          {
+            "src": "/images/hotel/photo-01.jpg",
+            "alt": "The Clouds Ahangama - Photo 1",
+            "caption": "The Clouds Ahangama"
+          },
+          {
+            "src": "/images/hotel/photo-02.jpg",
+            "alt": "The Clouds Ahangama - Photo 2",
+            "caption": "The Clouds Ahangama - Vue 2"
+          },
+          {
+            "src": "/images/hotel/photo-03.jpg",
+            "alt": "The Clouds Ahangama - Photo 3",
+            "caption": "The Clouds Ahangama - Vue 3"
+          },
+          {
+            "src": "/images/hotel/photo-04.webp",
+            "alt": "The Clouds Ahangama - Photo 4",
+            "caption": "The Clouds Ahangama - Vue 4"
+          },
+          {
+            "src": "/images/hotel/photo-05.webp",
+            "alt": "The Clouds Ahangama - Photo 5",
+            "caption": "The Clouds Ahangama - Vue 5"
+          },
+          {
+            "src": "/images/hotel/photo-06.jpg",
+            "alt": "The Clouds Ahangama - Photo 6",
+            "caption": "The Clouds Ahangama - Vue 6"
+          },
+          {
+            "src": "/images/hotel/photo-07.webp",
+            "alt": "The Clouds Ahangama - Photo 7",
+            "caption": "The Clouds Ahangama - Vue 7"
+          },
+          {
+            "src": "/images/hotel/photo-08.jpg",
+            "alt": "The Clouds Ahangama - Photo 8",
+            "caption": "The Clouds Ahangama - Vue 8"
+          },
+          {
+            "src": "/images/hotel/photo-09.jpg",
+            "alt": "The Clouds Ahangama - Photo 9",
+            "caption": "The Clouds Ahangama - Vue 9"
+          },
+          {
+            "src": "/images/hotel/photo-10.jpg",
+            "alt": "The Clouds Ahangama - Photo 10",
+            "caption": "The Clouds Ahangama - Vue 10"
+          },
+          {
+            "src": "/images/hotel/photo-11.jpg",
+            "alt": "The Clouds Ahangama - Photo 11",
+            "caption": "The Clouds Ahangama - Vue 11"
+          },
+          {
+            "src": "/images/hotel/photo-12.jpg",
+            "alt": "The Clouds Ahangama - Photo 12",
+            "caption": "The Clouds Ahangama - Vue 12"
+          },
+          {
+            "src": "/images/hotel/photo-13.jpg",
+            "alt": "The Clouds Ahangama - Photo 13",
+            "caption": "The Clouds Ahangama - Vue 13"
+          },
+          {
+            "src": "/images/hotel/photo-14.jpg",
+            "alt": "The Clouds Ahangama - Photo 14",
+            "caption": "The Clouds Ahangama - Vue 14"
+          },
+          {
+            "src": "/images/hotel/photo-15.jpg",
+            "alt": "The Clouds Ahangama - Photo 15",
+            "caption": "The Clouds Ahangama - Vue 15"
+          },
+          {
+            "src": "/images/hotel/photo-16.jpg",
+            "alt": "The Clouds Ahangama - Photo 16",
+            "caption": "The Clouds Ahangama - Vue 16"
+          },
+          {
+            "src": "/images/hotel/photo-17.jpg",
+            "alt": "The Clouds Ahangama - Photo 17",
+            "caption": "The Clouds Ahangama - Vue 17"
+          },
+          {
+            "src": "/images/hotel/photo-18.webp",
+            "alt": "The Clouds Ahangama - Photo 18",
+            "caption": "The Clouds Ahangama - Vue 18"
+          },
+          {
+            "src": "/images/hotel/photo-19.webp",
+            "alt": "The Clouds Ahangama - Photo 19",
+            "caption": "The Clouds Ahangama - Vue 19"
+          },
+          {
+            "src": "/images/hotel/photo-20.webp",
+            "alt": "The Clouds Ahangama - Photo 20",
+            "caption": "The Clouds Ahangama - Vue 20"
+          },
+          {
+            "src": "/images/hotel/photo-21.webp",
+            "alt": "The Clouds Ahangama - Photo 21",
+            "caption": "The Clouds Ahangama - Vue 21"
+          },
+          {
+            "src": "/images/hotel/photo-22.webp",
+            "alt": "The Clouds Ahangama - Photo 22",
+            "caption": "The Clouds Ahangama - Vue 22"
+          },
+          {
+            "src": "/images/hotel/photo-23.webp",
+            "alt": "The Clouds Ahangama - Photo 23",
+            "caption": "The Clouds Ahangama - Vue 23"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready for Paradise?",
+        "description": "Book your stay at The Clouds Ahangama and discover the magic of Ahangama.",
+        "buttonText": "Check Availability",
+        "buttonUrl": "https://www.booking.com/hotel/lk/the-clouds-ahangama.html",
+        "backgroundImage": "/images/hotel/photo-23.webp"
+      }
+    },
+    "footer": {
+      "copyright": "2026 The Clouds Ahangama. All rights reserved.",
+      "address": "64/3 Munidasa Mawatha, Ahangama 80650, Sri Lanka",
+      "phone": "077 800 4358"
+    },
+    "gallery": [
+      {
+        "src": "/images/hotel/photo-01.jpg",
+        "alt": "The Clouds Ahangama - Photo 1",
+        "caption": "The Clouds Ahangama"
+      },
+      {
+        "src": "/images/hotel/photo-02.jpg",
+        "alt": "The Clouds Ahangama - Photo 2",
+        "caption": "The Clouds Ahangama - Vue 2"
+      },
+      {
+        "src": "/images/hotel/photo-03.jpg",
+        "alt": "The Clouds Ahangama - Photo 3",
+        "caption": "The Clouds Ahangama - Vue 3"
+      },
+      {
+        "src": "/images/hotel/photo-04.webp",
+        "alt": "The Clouds Ahangama - Photo 4",
+        "caption": "The Clouds Ahangama - Vue 4"
+      },
+      {
+        "src": "/images/hotel/photo-05.webp",
+        "alt": "The Clouds Ahangama - Photo 5",
+        "caption": "The Clouds Ahangama - Vue 5"
+      },
+      {
+        "src": "/images/hotel/photo-06.jpg",
+        "alt": "The Clouds Ahangama - Photo 6",
+        "caption": "The Clouds Ahangama - Vue 6"
+      },
+      {
+        "src": "/images/hotel/photo-07.webp",
+        "alt": "The Clouds Ahangama - Photo 7",
+        "caption": "The Clouds Ahangama - Vue 7"
+      },
+      {
+        "src": "/images/hotel/photo-08.jpg",
+        "alt": "The Clouds Ahangama - Photo 8",
+        "caption": "The Clouds Ahangama - Vue 8"
+      },
+      {
+        "src": "/images/hotel/photo-09.jpg",
+        "alt": "The Clouds Ahangama - Photo 9",
+        "caption": "The Clouds Ahangama - Vue 9"
+      },
+      {
+        "src": "/images/hotel/photo-10.jpg",
+        "alt": "The Clouds Ahangama - Photo 10",
+        "caption": "The Clouds Ahangama - Vue 10"
+      },
+      {
+        "src": "/images/hotel/photo-11.jpg",
+        "alt": "The Clouds Ahangama - Photo 11",
+        "caption": "The Clouds Ahangama - Vue 11"
+      },
+      {
+        "src": "/images/hotel/photo-12.jpg",
+        "alt": "The Clouds Ahangama - Photo 12",
+        "caption": "The Clouds Ahangama - Vue 12"
+      },
+      {
+        "src": "/images/hotel/photo-13.jpg",
+        "alt": "The Clouds Ahangama - Photo 13",
+        "caption": "The Clouds Ahangama - Vue 13"
+      },
+      {
+        "src": "/images/hotel/photo-14.jpg",
+        "alt": "The Clouds Ahangama - Photo 14",
+        "caption": "The Clouds Ahangama - Vue 14"
+      },
+      {
+        "src": "/images/hotel/photo-15.jpg",
+        "alt": "The Clouds Ahangama - Photo 15",
+        "caption": "The Clouds Ahangama - Vue 15"
+      },
+      {
+        "src": "/images/hotel/photo-16.jpg",
+        "alt": "The Clouds Ahangama - Photo 16",
+        "caption": "The Clouds Ahangama - Vue 16"
+      },
+      {
+        "src": "/images/hotel/photo-17.jpg",
+        "alt": "The Clouds Ahangama - Photo 17",
+        "caption": "The Clouds Ahangama - Vue 17"
+      },
+      {
+        "src": "/images/hotel/photo-18.webp",
+        "alt": "The Clouds Ahangama - Photo 18",
+        "caption": "The Clouds Ahangama - Vue 18"
+      },
+      {
+        "src": "/images/hotel/photo-19.webp",
+        "alt": "The Clouds Ahangama - Photo 19",
+        "caption": "The Clouds Ahangama - Vue 19"
+      },
+      {
+        "src": "/images/hotel/photo-20.webp",
+        "alt": "The Clouds Ahangama - Photo 20",
+        "caption": "The Clouds Ahangama - Vue 20"
+      },
+      {
+        "src": "/images/hotel/photo-21.webp",
+        "alt": "The Clouds Ahangama - Photo 21",
+        "caption": "The Clouds Ahangama - Vue 21"
+      },
+      {
+        "src": "/images/hotel/photo-22.webp",
+        "alt": "The Clouds Ahangama - Photo 22",
+        "caption": "The Clouds Ahangama - Vue 22"
+      },
+      {
+        "src": "/images/hotel/photo-23.webp",
+        "alt": "The Clouds Ahangama - Photo 23",
+        "caption": "The Clouds Ahangama - Vue 23"
+      }
+    ]
+  },
+  "bookingUrl": "https://www.booking.com/hotel/lk/the-clouds-ahangama.html",
+  "photos": [
+    "photo-01.jpg",
+    "photo-02.jpg",
+    "photo-03.jpg",
+    "photo-04.webp",
+    "photo-05.webp",
+    "photo-06.jpg",
+    "photo-07.webp",
+    "photo-08.jpg",
+    "photo-09.jpg",
+    "photo-10.jpg",
+    "photo-11.jpg",
+    "photo-12.jpg",
+    "photo-13.jpg",
+    "photo-14.jpg",
+    "photo-15.jpg",
+    "photo-16.jpg",
+    "photo-17.jpg",
+    "photo-18.webp",
+    "photo-19.webp",
+    "photo-20.webp",
+    "photo-21.webp",
+    "photo-22.webp",
+    "photo-23.webp"
+  ],
+  "generatedAt": "2026-01-07T01:15:31.213Z"
+}
